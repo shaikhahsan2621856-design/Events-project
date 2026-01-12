@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+    <!-- project counter  -->
+    <h1 id="h1">First project :</h1>
+
+    <div class="container">
+
+        <h1 id="h1">COUNTER</h1>
+
+        <div id="iner">
+
+            <p id="add">0</p>
+
+            <div id="div">
+            <button id="Inc" onclick="allCount('inc')">Increment</button>
+            <button id="Dec" onclick="allCount('dec')">Decrement</button>
+            <button id="Res" onclick="allCount('res')">Rest</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Second Project -->
+
+    <h1>Second Project :</h1>
+
+   <div class="contain">
+    <h1 class="h1">Even Odd Checker</h1>
+     <input style="outline: 0;"  id="input" type="number" onfocus="border()" placeholder="enter number">
+     <br>
+         <button id="check" class="che" onclick="eofunction('check')">check</button>
+         
+         <p id="para"></p>
+     
+   </div>
+
+   <div class="con">
+    <h1 class="h1">Prime No Checker</h1>
+    <input style="outline: 0;" type="number" name="" id="inp"  placeholder="enter number">
+    <br>
+    <button class="che" onclick="prime()">check</button>
+    <p id="result"></p>
+   </div>
+
+    <!-- Third project -->
+
+    <h1>Third Project :</h1>
+<div class="main">
+   
+    <h1 class="h1">Show Password </h1>
+    <table>
+   
+    <tr>
+        <td>
+            <label for="">Name:</label>
+        </td>
+    <td>
+        <input style="font-size: 20px;outline: 0;" type="text" class="text" placeholder="enter your name">
+    </td>
+    </tr>
+    <br>
+
+    <tr>
+        <td>
+            <label for="">Password:</label>
+        </td>
+    <td>
+        <input style="font-size: 20px;outline: 0;" type="password" class="pass" id="pass" placeholder="enter your password">
+    <i onclick="show('event')" class="fa-solid fa-eye" id="eye"></i>
+    </td>
+    <td>
+        <i class="fa-solid fa-eye-slash" id="slasheye" style="display: none;"></i>
+    </td>
+    </tr>
+    </table>
+    <!-- <i class="fa-regular fa-eye" id="eye" onclick="showPassword()"></i> -->
+    <br>
+    
+    <button class="subm">Submit</button>
+
+   </div>
+
+</body>
+<script src="./script.js"></script>
+</html>
